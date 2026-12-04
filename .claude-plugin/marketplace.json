@@ -1,0 +1,17 @@
+{
+  "name": "chickpea",
+  "owner": {
+    "name": "Paperplane Labs, LLC"
+  },
+  "metadata": {
+    "description": "Chickpea for Claude Code"
+  },
+  "plugins": [
+    {
+      "name": "chickpea",
+      "source": "./plugins/chickpea",
+      "description": "Set up and change Chickpea Agents: AI teammates that work in your team's Slack.",
+      "version": "1.2.0"
+    }
+  ]
+}

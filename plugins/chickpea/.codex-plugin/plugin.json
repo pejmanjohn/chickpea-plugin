@@ -1,0 +1,57 @@
+{
+  "name": "chickpea",
+  "version": "1.2.0",
+  "description": "Set up and change Chickpea Agents: AI teammates that work in your team's Slack.",
+  "author": {
+    "name": "Paperplane Labs, LLC",
+    "url": "https://chickpea.co"
+  },
+  "homepage": "https://chickpea.co",
+  "license": "Apache-2.0",
+  "keywords": [
+    "slack",
+    "ai teammate",
+    "slack bot",
+    "agent",
+    "assistant",
+    "automation",
+    "team"
+  ],
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Chickpea",
+    "shortDescription": "AI teammates in your Slack",
+    "longDescription": "Chickpea gives your team AI teammates in Slack. Describe a chore that keeps landing on you, such as answering \"did this order ship?\" or chasing overdue invoices every Monday, and Chickpea sets up an Agent for it: a teammate with its own name and @handle. Until it joins a Channel, only you can message it. In a Channel, the people there can mention it, and once it is in a public Channel, any full member of your Slack workspace can message it directly. It keeps working when nobody has this chat open.\n\nFrom here you can set up a new Agent, change an Agent you already have, connect it to the tools that hold the answers (such as Gmail, Notion, HubSpot or Stripe), have it do work on a schedule, and see which Agents need attention. Sign-ins and keys for those tools are completed on Chickpea's own setup page, never in this chat.\n\nYou sign in with Slack, and your role in Chickpea decides what you can change, the same as in Chickpea's Admin. Each Agent you create joins your Slack workspace under its @handle and posts a welcome in each public Channel it joins, and an Agent with a schedule posts on that schedule.\n\nChickpea needs a Slack workspace on a paid Slack plan (Pro, Business+ or Enterprise), because each Agent's @handle is a Slack user group. Someone allowed to add apps to the workspace adds Chickpea to it from chickpea.co and becomes its first Owner. Chickpea is opening to more workspaces over time, so yours may have to wait.",
+    "developerName": "Paperplane Labs, LLC",
+    "category": "Productivity",
+    "capabilities": [
+      "Set up a Slack teammate for a recurring chore",
+      "Change an Agent's instructions, name, model or Channels",
+      "Connect an Agent to a service through a Chickpea setup page",
+      "Schedule recurring work for an Agent",
+      "Test an Agent on practice questions and fix what it gets wrong, one change at a time",
+      "See how your team uses an Agent and turn what it missed into test questions",
+      "Add an Agent to your team's Channels and draft an announcement for you to post",
+      "See which Agents need attention and how to fix them"
+    ],
+    "websiteURL": "https://chickpea.co",
+    "supportURL": "https://chickpea.co/contact",
+    "privacyPolicyURL": "https://chickpea.co/privacy",
+    "termsOfServiceURL": "https://chickpea.co/terms",
+    "brandColor": "#E8901A",
+    "brandColorDark": "#F2A12E",
+    "composerIcon": "./assets/icon.png",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "Set up a Slack teammate that answers \"did this order ship?\" for our sales team.",
+      "Edit my Chickpea Agent so its answers are shorter and friendlier.",
+      "Which of my Chickpea Agents need attention right now?"
+    ]
+  },
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/get-started/SKILL.md"
+    }
+  }
+}

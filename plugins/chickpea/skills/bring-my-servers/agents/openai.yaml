@@ -1,0 +1,7 @@
+interface:
+  display_name: "Bring my MCP servers"
+  short_description: "Add MCP servers you already use"
+  default_prompt: "Add the MCP servers I already use here to one of my Chickpea Agents."
+policy:
+  products: ["CODEX"]
+  allow_implicit_invocation: true

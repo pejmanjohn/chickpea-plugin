@@ -1,0 +1,7 @@
+interface:
+  display_name: "Connect a service"
+  short_description: "Connect a tool to an Agent"
+  default_prompt: "Connect Notion to one of my Chickpea Agents."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

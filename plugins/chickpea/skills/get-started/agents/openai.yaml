@@ -1,0 +1,7 @@
+interface:
+  display_name: "Get started with Chickpea"
+  short_description: "Set up your first Slack teammate"
+  default_prompt: "Set up a Slack teammate that answers \"did this order ship?\" for our sales team."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

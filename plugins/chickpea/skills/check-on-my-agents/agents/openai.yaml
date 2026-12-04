@@ -1,0 +1,7 @@
+interface:
+  display_name: "Check on my Agents"
+  short_description: "See what needs attention"
+  default_prompt: "Which of my Chickpea Agents need attention right now?"
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

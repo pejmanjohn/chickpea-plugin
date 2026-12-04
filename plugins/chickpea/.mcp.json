@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "chickpea": {
+      "type": "http",
+      "url": "https://app.chickpea.co/mcp"
+    }
+  }
+}

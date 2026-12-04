@@ -1,0 +1,23 @@
+{
+  "name": "chickpea",
+  "version": "1.2.0",
+  "description": "Set up and change Chickpea Agents: AI teammates that work in your team's Slack.",
+  "author": {
+    "name": "Paperplane Labs, LLC",
+    "url": "https://chickpea.co"
+  },
+  "homepage": "https://chickpea.co",
+  "license": "Apache-2.0",
+  "keywords": [
+    "slack",
+    "ai teammate",
+    "slack bot",
+    "agent",
+    "assistant",
+    "automation",
+    "team"
+  ],
+  "icon": "./assets/icon.png",
+  "privacyPolicyUrl": "https://chickpea.co/privacy",
+  "mcpServers": "./.mcp.json"
+}

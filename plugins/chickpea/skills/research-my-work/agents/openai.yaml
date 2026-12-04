@@ -1,0 +1,7 @@
+interface:
+  display_name: "Find an Agent in my work"
+  short_description: "Propose an Agent from my projects"
+  default_prompt: "Look at my projects and suggest a Chickpea Agent for my team."
+policy:
+  products: ["CODEX"]
+  allow_implicit_invocation: false

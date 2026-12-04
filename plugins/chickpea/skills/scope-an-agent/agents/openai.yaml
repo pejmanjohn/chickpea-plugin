@@ -1,0 +1,7 @@
+interface:
+  display_name: "Scope an Agent"
+  short_description: "Agree on its job and test questions"
+  default_prompt: "Help me decide what my Chickpea Agent should do and how to test it."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

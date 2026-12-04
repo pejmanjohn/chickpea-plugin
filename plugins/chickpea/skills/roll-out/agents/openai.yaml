@@ -1,0 +1,7 @@
+interface:
+  display_name: "Roll out an Agent"
+  short_description: "Share an Agent with your team"
+  default_prompt: "Help me share my Chickpea Agent with the team."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

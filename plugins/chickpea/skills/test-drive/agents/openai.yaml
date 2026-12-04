@@ -1,0 +1,7 @@
+interface:
+  display_name: "Test drive an Agent"
+  short_description: "Practice it and fix its answers"
+  default_prompt: "Test drive my Chickpea Agent and fix what it gets wrong."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

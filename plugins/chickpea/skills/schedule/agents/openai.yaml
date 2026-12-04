@@ -1,0 +1,7 @@
+interface:
+  display_name: "Schedule an Agent's work"
+  short_description: "Have an Agent post on a schedule"
+  default_prompt: "Every Monday I chase overdue invoices. Can a Slack teammate do that for me?"
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

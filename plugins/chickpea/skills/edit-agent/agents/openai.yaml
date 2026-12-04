@@ -1,0 +1,7 @@
+interface:
+  display_name: "Change a Chickpea Agent"
+  short_description: "Edit a Slack teammate you have"
+  default_prompt: "Edit my Chickpea Agent so its answers are shorter and friendlier."
+policy:
+  products: ["CHAT", "CODEX"]
+  allow_implicit_invocation: true

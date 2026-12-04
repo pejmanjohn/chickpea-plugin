@@ -1,0 +1,8 @@
+{
+  "name": "chickpea",
+  "version": "1.2.0",
+  "description": "Set up and change Chickpea Agents: AI teammates that work in your team's Slack.",
+  "author": "Paperplane Labs, LLC",
+  "logo": "./assets/logo.png",
+  "repository": "https://github.com/pejmanjohn/chickpea-plugin"
+}

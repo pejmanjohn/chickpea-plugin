@@ -11,7 +11,7 @@
       "name": "chickpea",
       "source": "./plugins/chickpea",
       "description": "Set up and change Chickpea Agents: AI teammates that work in your team's Slack.",
-      "version": "1.3.0"
+      "version": "1.4.0"
     }
   ]
 }
